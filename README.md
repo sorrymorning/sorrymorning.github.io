@@ -24,5 +24,5 @@
 
 
 ### 📫 Как связаться
-- Email: `aakmetgalievr@gmail.com`
+- Email: `aakhmetgalievr@gmail.com`
 - Telegram: [@realkilu](https://t.me/realkilu)
